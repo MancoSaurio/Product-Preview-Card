@@ -1,0 +1,172 @@
+:root {
+  /*Colors*/
+
+  /*Primary*/
+
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+
+  /*Neutral*/
+
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+
+  /*Fonts*/
+
+  --FontP: "Montserrat", sans-serif;
+  --FontS: "Fraunces", serif;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--FontP);
+  font-size: 1.5rem;
+  line-height: 1.5;
+  background-color: var(--Cream);
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+h1,
+h2,
+span {
+  font-family: var(--FontS);
+}
+
+a {
+  text-decoration: none;
+  color: var(--White);
+}
+.card {
+  margin: 1rem;
+  background-color: var(--White);
+  border-radius: 2rem;
+}
+
+.card img {
+  border-radius: 1rem 1rem 0 0;
+}
+
+.card-content {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.card-line-tag {
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  color: var(--Grey);
+  letter-spacing: 0.5rem;
+}
+
+.card-name-product {
+  line-height: 1;
+}
+
+.card-desc-product {
+  color: var(--Grey);
+}
+
+.card-precio-producto {
+  color: var(--Green-500);
+  font-size: 3.5rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.card-precio-producto span {
+  color: var(--Grey);
+  font-size: 1.5rem;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.card-btn {
+  background-color: var(--Green-500);
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  transition: 0.3s;
+}
+.card-btn:hover {
+  background-color: var(--Green-700);
+}
+
+.card-btn img {
+  width: 2.2rem;
+}
+
+@media (min-width: 768px) {
+  .card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 95rem;
+    overflow: hidden;
+  }
+
+  .card-content {
+    margin: 3rem;
+  }
+
+  .card-line-tag {
+    font-size: 2rem;
+  }
+
+  .card-name-product {
+    font-size: 5rem;
+  }
+
+  .card-desc-product {
+    font-size: 2.2rem;
+  }
+
+  .card-precio-producto {
+    font-size: 4.5rem;
+    gap: 3rem;
+  }
+
+  .card-precio-producto span {
+    font-size: 2rem;
+  }
+
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+  }
+  .card-btn {
+    padding: 2rem;
+    font-size: 2rem;
+  }
+  .card-btn img {
+    width: 3rem;
+  }
+}
